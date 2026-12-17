@@ -1,11 +1,9 @@
 ---
 layout: post
-title: 「日本学術振興会　第R032委員会第26回研究会」（2026年）
-date: 2026-11-13
+title: arXivに成果を公開
+date: 2026-12-17
 inline: true
 ---
-**📅 【講演】日本学術振興会 R032結晶成長技術を基礎とする産業創成委員会　第26回研究会「次世代酸化物半導体Ga2O3・r-GeO2の開発動向（仮）」**<br>
-太田がルチル構造GeO2の招待講演を行います．<br>
-・**日時**: 2026年11月30日(月)<br>
-・**場所**: 東北大学　金属材料研究所　講堂 <br>
-・※クローズドな研究会です
+**📄工学院大学との共同研究成果をarXivにプレプリントとして公開しました
+・タイトル：Interface and bulk models for band alignment in disordered rocksalt MgZnO
+・詳細はこちら
